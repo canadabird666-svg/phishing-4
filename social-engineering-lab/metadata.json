@@ -1,0 +1,5 @@
+{
+  "name": "Social Engineering Lab",
+  "description": "A professional cybersecurity dashboard for generating and testing educational phishing simulations using Gemini.",
+  "requestFramePermissions": []
+}
